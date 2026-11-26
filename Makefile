@@ -6,8 +6,8 @@ DOCKER_RELEASE          ?= development
 DOCKER_REG_NAME         ?= "docker.onedata.org"
 DOCKER_REG_USER         ?= ""
 DOCKER_REG_PASSWORD     ?= ""
-PROD_RELEASE_BASE_IMAGE ?= "onedata/oneprovider-common:2202-2"
-DEV_RELEASE_BASE_IMAGE  ?= "onedata/oneprovider-dev-common:2202-2"
+PROD_RELEASE_BASE_IMAGE ?= "onedata/oneprovider-common:26-1"
+DEV_RELEASE_BASE_IMAGE  ?= "onedata/oneprovider-dev-common:26-1"
 HTTP_PROXY              ?= "http://proxy.devel.onedata.org:3128"
 RETRIES                 ?= 0
 RETRY_SLEEP             ?= 300
@@ -39,7 +39,7 @@ OP_PANEL_VERSION              := $(shell echo ${OP_PANEL_VERSION} | tr - .)
 ONES3_VERSION                 := $(shell echo ${ONES3_VERSION} | tr - .)
 
 ONEPROVIDER_BUILD       ?= 1
-PKG_BUILDER_VERSION     ?= 2202-1
+PKG_BUILDER_VERSION     ?= 26-1
 
 ifdef IGNORE_XFAIL
 TEST_RUN := ./test_run.py --ignore-xfail
